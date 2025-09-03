@@ -1,18 +1,9 @@
 name: NixOS (nixpkgs unstable)
 
-on:
-  push:
-    branches: [ main ]
-    paths-ignore: [ "**.md" ]
-  pull_request:
-    branches: [ main ]
-    paths-ignore: [ "**.md" ]
-  schedule:
-    - cron: "0 0 * * *"
-
+on: push
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
